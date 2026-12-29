@@ -1,0 +1,58 @@
+.alarmDetails,.mailSection,.alarmRow,.alarmList{border-top:var(--thin)}
+.alarmDetails{margin:12px 0 4px;padding:7px 0}
+.alarmDetails>.between>.text{padding:5px 2px;font-size:13px}
+.alarmRow{padding:12px 0}
+.alarmRow button{padding:3px 6px;font-size:13px}
+.alarmRow small,.mailSection small,.alarmForecast small{display:block;margin-top:5px}
+.alarmRow .row{margin-top:5px;gap:4px}
+.alarmList{display:flex;width:100%;justify-content:space-between;text-align:left;border-radius:0;padding:11px 3px;align-items:baseline;flex-wrap:wrap;color:#24513f}
+.alarmList small{font-weight:400;font-variant-numeric:tabular-nums}
+.alarmSource{margin:5px 0 14px;border-bottom:var(--thin)}
+.alarmPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.alarmForm label{font-size:13px;margin:6px 0 8px;display:block}
+.alarmForm input,.alarmForm select,.alarmForm textarea{padding:7px 9px;background:#fff;min-height:35px;min-width:0}
+.alarmForm input[type=checkbox]{min-height:0}
+.alarmForm #modeHelp{display:block;margin-bottom:8px}
+.alarmForm .tick{display:flex;min-height:34px}
+#dayOptions{display:flex;gap:5px;justify-content:space-between;margin:1px 0 5px}
+#dayOptions label{position:relative;flex:1;margin:4px 0}
+#dayOptions input{position:absolute;inset:0;margin:0;height:100%;opacity:0;cursor:pointer}
+#dayOptions span{display:block;text-align:center;line-height:32px;border-radius:5px;background:#f4f5f5;color:#434947}
+#dayOptions input:checked+span{background:#25563f;color:#fff}
+#dayOptions input:focus-visible+span{outline:2px solid #467c65}
+#timeList,#leadList{display:flex;flex-wrap:wrap;gap:8px}
+.clockEdit{display:flex;align-items:center;gap:4px}
+.clockEdit input[type=number]{width:82px}
+.clockEdit button{padding:4px 8px;font-size:17px;color:#737978}
+#timeOptions,#hourWindow,.alertLeads{margin:8px 0 5px}
+#timeOptions .text,.alertLeads .text,#customDates .text{padding:4px 1px;font-size:13px}
+.alertLeads b{display:block;font-size:13px;font-weight:500;color:#555c62;margin-bottom:6px}
+.alarmForecast{margin:12px 0 6px;background:#f2f6f3;border-radius:8px;padding:12px 15px;min-height:54px}
+.alarmForecast strong{color:#205540;font-size:13px;font-weight:550;display:block;margin-bottom:4px}
+.alarmForecast div{display:flex;align-items:center;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums;padding-block:2px}
+.alarmForecast span{font-size:12.5px;color:#4c6358}
+.alarmForecast .warn,.alarmSource .warn,#mailWarning{color:#955121}
+.mailSection{margin-top:22px;padding-top:18px}
+.mailSection .between .tick{margin:0}
+.mailSection .digestPreview{margin:16px 0 12px}
+.digestPreview p{background:#f5f7f6;padding:12px;margin:10px 0;font-size:13px}
+@media(max-width:570px){
+  .alarmPair{gap:8px}
+  .alarmForm input,.alarmForm select{padding:5px;font-size:14px}
+  .mailSection .between{gap:4px;align-items:center}
+  .alarmList small{width:100%}
+}
+
+.alarmSource{padding-bottom:14px}
+.alarmSource h2{margin:0 0 6px}
+.alarmSource p{margin:5px 0}
+.alarmLine{width:100%;margin-top:3px}
+#compactRule{margin:20px 0 0}
+#compactRule b{font-size:15px}
+#compactRule small{display:block;margin-top:4px}
+#adjustRule{margin-top:18px;border-top:var(--thin);padding-top:12px}
+#adjustRule summary{color:#24513f}
+#pendingAlarms:not(:empty){margin:16px 0}
+#dueAlarms{border-left:3px solid #478367;background:#eff6f0;padding:5px 12px;margin:8px 0}
+#dueAlarms strong{color:#28563d;font-size:13px}
+#dueAlarms button{padding:4px;font-size:13px;display:block;text-align:left}

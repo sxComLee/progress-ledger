@@ -1,0 +1,108 @@
+.withOutcomes{--ink:#16604c;--selected:#e4eee8;--muted:#64726b;--hover:#f2f6f4;--line:#e3e9e5;--opine:#174f3e;--owash:#f0f6f2;color:#212924}
+.withOutcomes aside{background:#f6f8f7}
+.withOutcomes aside button.on,.withOutcomes aside button.on svg{color:var(--opine)}
+.withOutcomes .body{max-width:1110px;padding-top:clamp(26px,4vh,44px)}
+.withOutcomes .top{margin-bottom:17px}
+.withOutcomes .fill,.withOutcomes button.create{background:#155d49}
+.withOutcomes .fill:hover,.withOutcomes button.create:hover{background:#124d3d}
+.withOutcomes .ocWrap,.withOutcomes .ocLinks,.withOutcomes .ocWrap button{min-width:0}
+.ocWrap{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ocWrap button,.ocLinks button,.ocNote button{line-height:1.55;text-align:left;font-size:13px}
+.ocWrap .text,.ocLinks .text{padding:4px 0;gap:3px}
+.ocWrap .text svg,.ocLinks .text svg{width:14px;height:14px}
+.ocLinks,.ocTags{display:flex;flex-wrap:wrap;align-items:center;gap:5px 18px}
+.ocTags{gap:7px}
+.ocTop{padding-bottom:10px}
+.ocSection{margin:22px 0 10px}
+.ocFooter{padding-top:13px;margin:0 0 22px}
+.ocList,.ocArea:first-child{border-top:1px solid var(--line)}
+.ocLine{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
+.ocReview{display:grid;grid-template-columns:minmax(0,1fr) max-content;justify-content:stretch;gap:5px 16px;padding:15px 0;border-radius:0;text-align:left}
+.ocReview:hover,.ocTrace:hover,.ocIdea:hover{background:#f8faf9}
+.ocReview>span:first-child{grid-column:1/-1}
+.ocTarget{display:flex;align-items:baseline;gap:3px 10px;flex-wrap:wrap;color:#313c37}
+.ocTarget small{font-size:12px}
+.ocDot{display:inline-block;border-radius:50%;width:7px;height:7px;flex:none;align-self:center}
+.ocDiff{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 11px}
+.ocDiff>span,.ocDiff>i{font-size:13px;color:var(--muted);font-style:normal}
+.ocDiff>strong{font-size:16px;font-weight:600;color:var(--opine)}
+.ocSource{display:inline-flex;gap:1px;align-items:center;font-size:12px}
+.ocSource svg{width:14px;height:14px}
+.ocYes,.ocChip,.ocConflict{padding:7px 14px;border-radius:6px;background:var(--owash);color:var(--ink);font-weight:550}
+.ocChip{color:#38453f;background:#f3f5f4;font-weight:470}
+.ocConflict{color:#995310;background:#fcf3e8}
+.ocYes:hover,.ocChip:hover{background:var(--selected)}
+.ocArea{display:grid;grid-template-columns:122px minmax(0,1fr);gap:12px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)}
+.ocArea h3 .text{color:#313c37;font-weight:560}
+.ocArea h3 svg{color:var(--muted)}
+.ocIdea,.ocTrace{display:grid;align-items:center;justify-content:stretch;width:100%;padding:14px 0;gap:14px;grid-template-columns:14px minmax(0,1fr) 17px;border-top:1px solid var(--line);border-radius:0}
+.ocIdea b,.ocTrace b,.ocTrace span span{display:block;margin-top:3px;font-size:15.5px;font-weight:570}
+.ocTrace{grid-template-columns:92px minmax(0,1fr) max-content 17px}
+.ocTrace b{font-size:13.5px}
+.ocTrace span span{color:#53635b;font-weight:400;font-size:13px}
+.ocIdea svg,.ocTrace svg,.ocResult summary svg{color:var(--muted);width:15px}
+.ocMore{margin:0 0 14px}
+.ocNote,.ocPending{border-radius:9px;background:var(--owash);padding:15px 17px;margin:12px 0 17px}
+.ocNote strong,.ocVerified{color:var(--ink);font-weight:590}
+.ocNote p{font-weight:510;margin:5px 0}
+.ocNote .ocLinks{margin-top:11px}
+.ocPending{background:#f8faf9}
+.ocPending .ocLine:last-child{border:0}
+.ocPlan{display:flex;align-items:center;gap:9px;justify-content:space-between}
+.ocPlan .ocTitle{flex:1;display:block;padding-inline:0}
+.ocMission,.ocFact{display:grid;grid-template-columns:60px minmax(0,1fr);align-items:baseline;gap:8px;padding-top:17px}
+.ocMission small{font-size:13px;font-weight:560;color:var(--ink)}
+.ocMission h2{font-weight:550}
+.ocFact h3{font-size:13px}
+.ocFact p{margin-bottom:5px}
+.ocResult,.ocWrap details{margin:0;padding:0;border:0;border-radius:0}
+.ocWrap .ocResult{border-top:1px solid var(--line)}
+.ocResult:last-of-type{border-bottom:1px solid var(--line)}
+.ocResult summary{display:grid;align-items:center;grid-template-columns:58px minmax(0,1fr) auto 17px;gap:10px;list-style:none;cursor:pointer;padding:15px 0}
+.ocResult summary::-webkit-details-marker{display:none}
+.ocResult>summary::before{display:none;content:none}
+.ocResult summary>span{text-align:right}
+.ocResult summary>b{min-width:0}
+.ocResult summary>small{font-variant-numeric:tabular-nums}
+.ocWrap .ocCaption{display:block;color:#65726c;font-size:12px;margin-block:4px}
+.ocResult summary b{font-size:14px;font-weight:550}
+.ocResult summary>span{max-width:290px;font-size:13px;color:#88531e}
+.ocResult summary .ocVerified{color:var(--ink)}
+.ocResult[open] summary svg{transform:rotate(180deg)}
+.ocResult p,.ocResult .ocLinks{margin:0 20px 10px 68px;font-size:13px;color:#42524a}
+.ocWrap>details:not(.ocResult){padding:10px 0}
+.ocWrap>.ocLinks{margin:10px 0}
+.ocWrap .inboxQuote,.ocWrap>p,.ocWrap>.ocDiff,.ocWrap>.between:not(.ocTop){margin-block:10px}
+.ocOption{display:flex;align-items:baseline;gap:10px;padding:10px;background:#f8faf9;border-radius:8px}
+.ocOption input{flex:none;width:16px;height:16px;accent-color:var(--ink)}
+.ocWarning{padding:11px;background:#faf2e7;border-radius:7px;color:#794812;margin-block:10px}
+@media(max-width:1040px){
+ .ocReview{grid-template-columns:minmax(0,1fr)}
+ .ocResult summary>span{max-width:214px}
+}
+@media(max-width:660px){
+ .ocArea{grid-template-columns:minmax(0,1fr);gap:6px;padding:10px 0}
+ .ocLine{gap:7px}
+ .ocWrap .ocReview{padding:11px 0}
+ .ocWrap .ocYes,.ocWrap .ocChip,.ocConflict{padding-inline:10px}
+ .ocDiff{gap:2px 7px}
+ .ocDiff strong{font-size:14px}
+ .ocDiff>span,.ocSource{font-size:12px}
+ .ocTarget{gap:3px 6px}
+ .ocTarget small{width:100%}
+ .ocMission,.ocFact{grid-template-columns:54px minmax(0,1fr);gap:6px}
+ .ocResult summary{grid-template-columns:37px minmax(0,1fr) 16px;align-items:baseline;gap:4px 7px;padding:11px 0}
+ .ocResult summary>span{grid-column:2;grid-row:2;max-width:none;text-align:left}
+ .ocResult summary svg{grid-row:1/3;align-self:center;grid-column:3}
+ .ocResult .ocLinks,.ocResult p{margin-left:44px;margin-right:0}
+ .ocTrace{grid-template-columns:minmax(0,1fr) auto 15px;gap:5px}
+ .ocTrace>span{grid-row:2;grid-column:1/3}
+ .ocTrace>small br{display:none}
+ .ocTrace>svg{grid-column:3;grid-row:1/3}
+ .ocNote,.ocPending{padding:11px}
+ .ocLinks{gap:5px 11px}
+ .withOutcomes .body{padding-top:14px}
+ .ocWrap .ocIdea b{font-size:14.5px}
+ .ocWrap .ocFooter,.ocWrap .ocTop{gap:4px 9px}
+}
+@media(pointer:coarse){.ocWrap button,.ocWrap select,.ocResult summary{min-height:44px}}
