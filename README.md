@@ -4,7 +4,7 @@
 
 比如你上午用 Codex 改完样张，下午在 Antigravity 里讨论作者反馈。晚上打开进展簿，两轮对话提出的更新会归到「创刊号」下。你可以对照原话，决定是继续等作者核对，还是安排下一步。
 
-[先看演示](#安装与试用) · [使用 SQLite](#使用-sqlite) · [接入 Codex 或 Antigravity](#接入-codex-或-antigravity) · [接入自己的 Agent](#接入自己的-agent) · [排查问题](#排查问题)
+[先看演示](#安装与试用) · [使用 SQLite](#使用-sqlite) · [接入 Codex 或 Antigravity](#接入-codex-或-antigravity) · [接入自己的 Agent](#接入自己的-agent) · [排查问题](#排查问题) · [Apache 2.0](LICENSE)
 
 ![进展簿虚构示例。左侧按项目列出待确认的进展，右侧对照“明天进行”与拟修改的日期，保留原状态和负责人。](docs/review.png)
 
@@ -234,4 +234,6 @@ python3 -I -B ledger_cli.py backup ../my-ledger/data ../my-backup.sqlite3
 
 ## 许可证
 
-项目尚未指定开源许可证。[农历数据](web/alarm.js) 由 lunar-javascript 1.8.2 离线生成，文件中保留了原作者的 MIT 许可和署名。
+进展簿采用 [Apache License 2.0](LICENSE)（`Apache-2.0`）。
+
+[农历数据](web/alarm.js) 由 lunar-javascript 1.8.2 离线生成，仍遵循 MIT 许可证。文件中保留了原作者 6tail 的版权声明和许可全文。

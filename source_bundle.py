@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parent
 FILES=(
     'ledger.py','ledger_cli.py','sync_port.py','web/sqlite.js','tests/test_ledger.py','SQLite.md',
     'web/outcomes.js','web/outcomes.css',
-    '.gitignore','README.md','接入其他Agent.md','agent_bridge.py','host_client.py','readback.py',
+    '.gitignore','LICENSE','README.md','接入其他Agent.md','agent_bridge.py','host_client.py','readback.py',
     'setup_local.py','demo_adapter.py','reminder_protocol.py','mail_worker.py','mail_login.py','tests/test_mail_login.py',
     'web/alarm.js','web/reminders.js','web/notice-mail.js','web/reminders.css','tests/test_reminders.py','source_bundle.py','build.py','turn.py',
     'tests/test_turn.py','tests/test_adapter.py','tests/test_delivery.py','tests/test_readback.py','tests/test_project_choice.py',
